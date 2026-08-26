@@ -1,0 +1,211 @@
+:root {
+  --ink: #1B2430;
+  --paper: #F3F1EC;
+  --panel: #FFFFFF;
+  --indigo: #2E3A6E;
+  --indigo-deep: #1E2750;
+  --brass: #C08A2E;
+  --line: #E1DDD3;
+  --muted: #6B7280;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Iowan Old Style", serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.app-shell {
+  max-width: 1000px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 20px 16px;
+}
+
+/* ---- Topbar ---- */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 2px solid var(--indigo);
+  margin-bottom: 24px;
+}
+
+.topbar-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mark-glyph {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--indigo);
+  color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.mark-text { display: flex; flex-direction: column; line-height: 1.25; }
+.mark-text strong { font-size: 19px; }
+.mark-text span { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); }
+
+.status-pill {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  color: var(--indigo-deep);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--panel);
+}
+.dot { width: 7px; height: 7px; border-radius: 50%; background: #4C8A5E; display: inline-block; }
+
+/* ---- Layout ---- */
+.layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 22px;
+}
+
+.topics h2 {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  margin: 4px 0 12px;
+}
+.topics ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.topics li {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  padding: 10px 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brass);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.topics li:hover { transform: translateX(2px); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+.topics-note { font-size: 12px; color: var(--muted); margin-top: 16px; line-height: 1.5; }
+
+/* ---- Chat panel ---- */
+.chat-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  min-height: 480px;
+  overflow: hidden;
+}
+
+.chat-log {
+  flex: 1;
+  padding: 22px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: 60vh;
+}
+
+.msg { display: flex; }
+.msg.user { justify-content: flex-end; }
+
+.bubble {
+  max-width: 78%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.msg.bot .bubble {
+  background: #EDEFF7;
+  border-bottom-left-radius: 3px;
+  color: var(--indigo-deep);
+}
+.msg.user .bubble {
+  background: var(--indigo);
+  color: #fff;
+  border-bottom-right-radius: 3px;
+}
+
+.msg.bot .meta {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--muted);
+  margin-top: 4px;
+  padding-left: 4px;
+}
+
+.composer {
+  display: flex;
+  gap: 10px;
+  padding: 16px;
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+}
+.composer input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  background: #fff;
+}
+.composer input:focus {
+  outline: 2px solid var(--brass);
+  outline-offset: 1px;
+}
+.composer button {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  background: var(--indigo);
+  color: #fff;
+  border: none;
+  padding: 0 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.composer button:hover { background: var(--indigo-deep); }
+
+.foot-note {
+  text-align: center;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  color: var(--muted);
+  padding-top: 18px;
+}
+
+@media (max-width: 720px) {
+  .layout { grid-template-columns: 1fr; }
+  .topics { display: flex; flex-direction: column; }
+  .topics ul { flex-direction: row; flex-wrap: wrap; }
+  .topics li { flex: 1 1 auto; }
+}

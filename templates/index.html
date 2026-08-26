@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Assist | Student Query Chatbot</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-mark">
+        <span class="mark-glyph">CA</span>
+        <div class="mark-text">
+          <strong>Campus Assist</strong>
+          <span>Student Query Desk</span>
+        </div>
+      </div>
+      <div class="status-pill"><span class="dot"></span>Online 24/7</div>
+    </header>
+
+    <main class="layout">
+      <aside class="topics">
+        <h2>Ask about</h2>
+        <ul>
+          <li data-q="How can I apply for admission?">Admissions</li>
+          <li data-q="What courses are offered?">Courses</li>
+          <li data-q="What is the fee structure?">Fees</li>
+          <li data-q="Does the college provide internships?">Internships</li>
+          <li data-q="What is the placement record?">Placements</li>
+        </ul>
+        <p class="topics-note">Tap a topic or just type your question below in plain English.</p>
+      </aside>
+
+      <section class="chat-panel">
+        <div class="chat-log" id="chatLog">
+          <div class="msg bot">
+            <div class="bubble">
+              Hi! I'm Campus Assist. Ask me anything about admissions, courses, fees, internships, or placements.
+            </div>
+          </div>
+        </div>
+
+        <form class="composer" id="composerForm" autocomplete="off">
+          <input type="text" id="userInput" placeholder="Type your question..." aria-label="Type your question" />
+          <button type="submit" aria-label="Send">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="foot-note">Minor Project — AI Chatbot for Student Queries · NLP intent classification demo</footer>
+  </div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

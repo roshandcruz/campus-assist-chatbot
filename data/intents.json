@@ -1,0 +1,253 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening", "Is anyone there?", "Hey there", "Namaste"],
+      "responses": ["Hello! I'm the college assistant chatbot. Ask me about admissions, courses, fees, internships, or placements.", "Hi there! How can I help you with college information today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "That's all", "Thanks, bye", "Close chat"],
+      "responses": ["Goodbye! Feel free to come back if you have more questions.", "Take care! All the best with your queries."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Thanks a lot", "Appreciate it"],
+      "responses": ["You're welcome!", "Happy to help! Anything else you'd like to know?"]
+    },
+    {
+      "tag": "admission_process",
+      "patterns": [
+        "How can I apply for admission?",
+        "What is the admission process?",
+        "How do I get admission in this college?",
+        "Steps to apply for a course",
+        "How to register for admission",
+        "Admission procedure",
+        "Where do I apply?",
+        "How do I fill the admission form?",
+        "Guide me through the admission steps",
+        "What documents are needed for admission",
+        "Is there an entrance exam for admission",
+        "How to enroll in this college",
+        "Process to join this college",
+        "What is required to get admitted"
+      ],
+      "responses": [
+        "Admissions are done through our online portal. Fill the application form, upload required documents (10th/12th marksheets, ID proof), pay the application fee, and appear for the entrance test/interview if applicable.",
+        "You can apply online via the college admissions portal. The process includes form submission, document verification, and a merit-based or entrance-test-based shortlisting."
+      ]
+    },
+    {
+      "tag": "admission_eligibility",
+      "patterns": [
+        "What is the eligibility criteria?",
+        "Am I eligible for admission?",
+        "Minimum marks required for admission",
+        "Eligibility for B.Tech admission",
+        "What percentage is required?",
+        "What marks do I need in 12th",
+        "Qualification needed to join B.Tech",
+        "Do I need PCM subjects for engineering",
+        "What are the entry requirements",
+        "Can I apply with 55 percent marks"
+      ],
+      "responses": [
+        "Eligibility generally requires a minimum of 60% in 12th grade with Physics, Chemistry, and Mathematics for engineering courses. Specific programs may have different criteria — check the official brochure for exact numbers.",
+        "Eligibility varies by course. For UG programs, a pass with minimum aggregate marks in the qualifying exam is required. Please specify your course of interest for exact criteria."
+      ]
+    },
+    {
+      "tag": "admission_deadline",
+      "patterns": [
+        "What is the last date for admission?",
+        "Admission deadline",
+        "When does the admission process close?",
+        "Last date to apply",
+        "By when should I submit my application",
+        "Closing date for admissions",
+        "Till when is the application window open"
+      ],
+      "responses": [
+        "Admission deadlines are usually announced on the official website in May-June for the upcoming academic year. Please check the admissions page for exact dates as they vary year to year."
+      ]
+    },
+    {
+      "tag": "courses_offered",
+      "patterns": [
+        "What courses are offered?",
+        "List of courses available",
+        "Which programs does the college offer?",
+        "What branches are available in engineering?",
+        "Do you offer computer science?",
+        "What UG and PG programs are there?",
+        "Tell me about the degree programs",
+        "Which streams can I choose from",
+        "What subjects can I study here",
+        "Do you have an MBA program",
+        "List of departments in the college",
+        "What specializations are available in B.Tech"
+      ],
+      "responses": [
+        "We offer UG programs such as B.Tech (CSE, ECE, Mechanical, Civil, IT), BCA, and BBA, along with PG programs like M.Tech, MCA, and MBA.",
+        "Our college offers a range of undergraduate and postgraduate courses across engineering, computer applications, and management. Let me know which stream you're interested in for more details."
+      ]
+    },
+    {
+      "tag": "course_duration",
+      "patterns": [
+        "How long is the B.Tech course?",
+        "Duration of MCA program",
+        "How many years is the degree?",
+        "Course duration",
+        "How many semesters in B.Tech",
+        "Number of years to complete MBA",
+        "Is BCA a 3 year course"
+      ],
+      "responses": [
+        "B.Tech and BCA/BBA programs are typically 4 years and 3 years respectively, while M.Tech and MCA programs are 2 years."
+      ]
+    },
+    {
+      "tag": "fees_structure",
+      "patterns": [
+        "What is the fee structure?",
+        "How much are the fees?",
+        "Tuition fees for B.Tech",
+        "Fee details",
+        "What is the annual fee?",
+        "How much does the course cost?",
+        "Semester fee amount",
+        "What is the total course fee",
+        "How much do I need to pay per year",
+        "Hostel and mess fee details",
+        "Fee breakdown for engineering"
+      ],
+      "responses": [
+        "Fee structures vary by program. Engineering courses typically range between certain limits per year set by the college/university, and hostel/mess fees are charged separately. Please check the official fee circular for the exact, updated figures.",
+        "The fees differ based on the course and category (general/reserved). For exact figures, please refer to the fee structure PDF on the college website or the accounts office."
+      ]
+    },
+    {
+      "tag": "fees_scholarship",
+      "patterns": [
+        "Is there any scholarship available?",
+        "Do you offer fee waivers?",
+        "Scholarship for meritorious students",
+        "Financial aid options",
+        "Is there a scholarship for economically weaker students?",
+        "Any merit scholarships for toppers",
+        "Government scholarship schemes available",
+        "How do I apply for a scholarship",
+        "Fee concession for sports quota"
+      ],
+      "responses": [
+        "Yes, scholarships are available for merit-based, sports, and economically weaker sections, as well as government scholarships (like state/central schemes). Check with the scholarship cell for eligibility and application steps."
+      ]
+    },
+    {
+      "tag": "fees_payment",
+      "patterns": [
+        "How can I pay the fees?",
+        "Modes of fee payment",
+        "Can I pay fees online?",
+        "Fee payment installments",
+        "Is net banking accepted for fee payment",
+        "Can fees be paid in EMI",
+        "Where do I submit fee payment receipt"
+      ],
+      "responses": [
+        "Fees can be paid online through the student portal via net banking, debit/credit card, or UPI. Installment options may also be available — check with the accounts department."
+      ]
+    },
+    {
+      "tag": "internships_info",
+      "patterns": [
+        "Does the college provide internships?",
+        "How can I get an internship?",
+        "Internship opportunities",
+        "Which companies offer internships?",
+        "Is internship mandatory?",
+        "Internship process",
+        "Can I do an internship in a company of my choice",
+        "How do I find internships through college",
+        "Are internships paid or unpaid",
+        "Does the T&P cell arrange internships",
+        "Summer internship opportunities"
+      ],
+      "responses": [
+        "Yes, the Training & Placement Cell facilitates internships with partner companies during summer breaks and the final year. Students can also apply independently and get it approved by the department.",
+        "Internships are coordinated through the T&P cell. Companies visit campus for internship drives, typically in the 3rd/6th/7th semester depending on your program."
+      ]
+    },
+    {
+      "tag": "internship_duration",
+      "patterns": [
+        "How long is the internship?",
+        "Internship duration",
+        "Is internship for 6 months or 2 months?",
+        "How many weeks is the summer internship",
+        "When do internships usually happen"
+      ],
+      "responses": [
+        "Internship duration typically ranges from 4-8 weeks for summer internships, and can extend to 6 months for final-year project-based internships, depending on the company and program requirements."
+      ]
+    },
+    {
+      "tag": "placements_info",
+      "patterns": [
+        "What is the placement record?",
+        "Which companies visit for placements?",
+        "Placement statistics",
+        "Average package offered",
+        "Highest package",
+        "Placement percentage",
+        "Do you have campus placements?",
+        "Which recruiters visit the campus",
+        "What is the highest CTC offered",
+        "How many students got placed last year",
+        "Tell me about the placement cell",
+        "Job opportunities after graduation"
+      ],
+      "responses": [
+        "Our Training & Placement Cell organizes campus drives with reputed companies each year. Placement statistics (average package, highest package, placement percentage) are published annually on the college website's placement report.",
+        "Yes, we have an active placement cell with companies visiting for on-campus recruitment. For the latest package and company details, please check the official placement brochure."
+      ]
+    },
+    {
+      "tag": "placement_eligibility",
+      "patterns": [
+        "What is the eligibility for placements?",
+        "CGPA required for placement",
+        "Am I eligible to sit for placements?",
+        "Placement criteria",
+        "Minimum CGPA needed for placement drives",
+        "Can I sit for placements with a backlog"
+      ],
+      "responses": [
+        "Placement eligibility generally requires a minimum CGPA (commonly around 6.0-6.5), no active backlogs, and adherence to attendance criteria. Specific companies may set additional criteria."
+      ]
+    },
+    {
+      "tag": "contact_info",
+      "patterns": [
+        "How can I contact the college?",
+        "What is the college address?",
+        "Phone number of admission office",
+        "Email id for queries",
+        "How to reach the campus"
+      ],
+      "responses": [
+        "You can reach the admission office via the contact details listed on the official college website, or visit the campus during working hours (Mon-Sat, 9 AM - 5 PM)."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm sorry, I didn't quite understand that. Could you rephrase your question? I can help with admissions, courses, fees, internships, and placements.",
+        "I'm not sure about that yet. Try asking about admission process, course details, fee structure, internships, or placement records."
+      ]
+    }
+  ]
+}
